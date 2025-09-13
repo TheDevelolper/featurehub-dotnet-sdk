@@ -58,7 +58,7 @@ You could implement it in the following way:
 ```c#
 // start by creating a IFeatureHubConfig object and telling it where your host server is and your
 // client-evaluated API Key 
-var config = new FeatureHubConfig("http://localhost:8903",
+var config = new EdgeFeatureHubConfig("http://localhost:8903",
   "default/82afd7ae-e7de-4567-817b-dd684315adf7/SJXBRyGCe1dZ*PNYGy7iOFeKE");
   
 config.Init(); // tell it to asynchronously connect and start listening
